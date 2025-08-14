@@ -1,0 +1,57 @@
+:root {
+    --bg-color: #F5F4F0;
+    --border-primary: #d9d9d9;
+
+    --text-primary: #1b1b1b;
+    --text-seconadary: #333333;
+    --text-tertiary: #696969;
+    --text-headline: #e1624f;
+
+    --ff: 'Open Sans', sans-serif;
+}
+
+.headline {
+    color: #e95310;
+    font-weight: bold;    
+}
+
+.container {
+    margin: 60px auto;
+    width: 1120px;
+}
+
+img {
+    width: 100%;
+    height: 41.25rem;
+    border-radius: 32px;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--ff);
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1, p {
+    margin: 0;
+}
+
+.title {
+    margin-bottom: 40px;
+}
+
+.legenda {
+    color: var(--text-seconadary);
+    font-size: 1rem;
+    font-style: italic;
+    margin-top: 24px;
+}
+
+.artigo {
+    border-top: var(--border-primary) solid 1px;
+    margin-top: 40px;
+    padding-top: 40px;
+    
+}
