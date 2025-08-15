@@ -54,7 +54,7 @@ h1, h2, h3, p {
     border-top: var(--border-primary) solid 1px;
     margin-top: 40px;
     padding-top: 64px;
-    
+    border-bottom: var(--border-primary) solid 1px;
 }
 
 .legend1 {
@@ -104,4 +104,25 @@ img + h2 {
 
 .accent-pink {
     color: #E5245E;
+}
+
+.artigo + p {
+    margin-top: 48px;
+}
+
+.agradecimento {
+    margin-top: 80px;
+    display: flex;
+}
+.icon {
+    height: 16px;
+    width: 16px;
+    padding: 4px 4px 0 4px;
+    margin: 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    color: var(--text-seconadary);
 }
